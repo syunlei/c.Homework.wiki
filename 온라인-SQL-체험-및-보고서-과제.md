@@ -1,12 +1,12 @@
-# 2. 온라인 SQL 체험 및 보고서 과제
+# 온라인 SQL 체험 및 보고서 과제
 
-## 1) 실습 환경 캡처
+## 1. 실습 환경 캡처
 
 <img width="600" height="400" alt="0" src="https://github.com/user-attachments/assets/dea4ec9c-0313-43b1-a654-93cf6ae490cf" />
 
 > 우측 상단 Select Database에서 MySQL 5.6을 지정한 후의 실습 환경 입니다.
 
-## 2) SQL 실행 결과 캡처
+## 2. SQL 실행 결과 캡처
 ### A-1
 <img width="1000" height="600" alt="1-1" src="https://github.com/user-attachments/assets/a3e61441-842a-4554-a9c1-f5597ef94cc0" />
 <img width="1000" height="600" alt="1-2" src="https://github.com/user-attachments/assets/48cf8285-35c2-41b3-8f65-dcf3d4bceaa7" />
@@ -46,7 +46,7 @@
 <img width="1000" height="600" alt="11-2" src="https://github.com/user-attachments/assets/32c765b4-6b27-4e31-b527-c6ce66cb2c2b" />
 
 
-## 3) 개념 정리
+## 3. 개념 정리
 
 ### 관계 스키마 vs 속성
 > 관계 스키마는 하나의 테이블을 정의하는 전체 구조로, 테이블 이름, 속성 목록, 자료형, 제약 조건 등을 포함하는 설계도에 해당한다. 반면 속성은 이 설계도를 구성하는 개별 열(column)이며, 실제 데이터가 저장되는 단위 요소이다. 즉, 관계 스키마는 테이블의 구조 전체를 정의하는 상위 개념이고, 속성은 그 구조를 이루는 최소 단위이다.
